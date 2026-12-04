@@ -300,27 +300,27 @@ const BG={noche:"data:image/webp;base64,UklGRqJzAABXRUJQVlA4IJZzAABQngKdASpMBGUC
 
 const TOURS={
  westminster:{name:"Westminster y Big Ben",short:"Big Ben",icon:"bigben",bg:"noche",lat:51.5007,lng:-0.1246,r:350,reward:["bigben"],
-  hi:"Welcome to Westminster, explorers! Look up: that famous clock tower is one of the most photographed places in the world. Ready to discover its secrets?",
+  hi:"Hello, explorers, and welcome to Westminster! Now, look up. That famous clock tower is one of the most photographed places in the whole world. Ready to discover its secrets? Let's go!",
   hiEs:"¡Bienvenidos a Westminster! Miren hacia arriba: esa torre del reloj es de los lugares más fotografiados del mundo. ¿Listos para descubrir sus secretos?",
   facts:[
    ["Big Ben no es la torre","Big Ben es el nombre de la gran campana de adentro. La torre se llama Elizabeth Tower desde 2012.","Big Ben is the bell, not the tower."],
    ["Una campana enorme","La campana pesa más de 13 toneladas, más o menos lo mismo que dos elefantes.","It weighs more than two elephants!"],
-   ["Ajustado con monedas","Para que el reloj vaya a tiempo, ponen o quitan monedas viejas de un penique en el péndulo.","They use pennies to fix the time."],
+   ["Ajustado con monedas","Para que el reloj marque la hora exacta, ponen o quitan monedas antiguas de un penique sobre el péndulo.","They use old pennies to keep the clock on time."],
    ["Relojes gigantes","Cada una de sus cuatro carátulas mide unos 7 metros de diámetro.","Each clock face is about 7 metres wide."]],
   say:["What time is it?","¿Qué hora es?"],
-  quiz:{q:"¿Qué es realmente Big Ben?",o:["La torre del reloj","La campana grande","El palacio"],a:1,why:"Big Ben es la campana. La torre es Elizabeth Tower."}},
+  quiz:{q:"Big Ben es el nombre de…",o:["La torre del reloj","La campana grande que está adentro","El Parlamento"],a:1,why:"Big Ben es la campana. La torre se llama Elizabeth Tower."}},
  eye:{name:"London Eye",short:"London Eye",icon:"eye",bg:"noche",lat:51.5033,lng:-0.1196,r:300,reward:["eye"],
-  hi:"Hello and welcome to the London Eye! Get ready to see the whole city from above. Hold on tight, the view is amazing.",
-  hiEs:"¡Bienvenidos al London Eye! Prepárense para ver toda la ciudad desde arriba. La vista es increíble.",
+  hi:"Hello and welcome to the London Eye! Get ready to see the whole city from up high. Find a good spot by the window, the view is amazing.",
+  hiEs:"¡Bienvenidos al London Eye! Prepárense para ver toda la ciudad desde lo alto. Busquen un buen lugar junto a la ventana, la vista es increíble.",
   facts:[
    ["Una vuelta, media hora","Una vuelta completa tarda unos 30 minutos, tan lento que puedes subir sin que se detenga.","One trip takes about 30 minutes."],
-   ["Sin cápsula 13","Hay 32 cápsulas, numeradas del 1 al 33. Se saltan el 13 por superstición.","There is no capsule number 13."],
+   ["Sin cápsula 13","Tiene 32 cápsulas numeradas del 1 al 33: se saltan el número 13 por superstición.","There is no capsule number 13."],
    ["Muy alto","Mide 135 metros. En un día despejado se ve hasta 40 kilómetros a la redonda.","It is 135 metres tall."],
    ["Para el año 2000","Se construyó para celebrar el nuevo milenio y se quedó para siempre.","It opened for the year 2000."]],
   say:["Can you take a photo of us, please?","¿Nos puedes tomar una foto, por favor?"],
-  quiz:{q:"¿Qué número de cápsula no existe?",o:["7","13","32"],a:1,why:"No hay cápsula 13, por superstición."}},
+  quiz:{q:"¿Cuánto tarda una vuelta completa en el London Eye?",o:["5 minutos","Unos 30 minutos","2 horas"],a:1,why:"Gira tan despacio que una vuelta dura unos 30 minutos."}},
  tower:{name:"Tower of London y Tower Bridge",short:"Tower Bridge",icon:"bridge",bg:"noche",lat:51.5055,lng:-0.0754,r:450,reward:["bridge"],
-  hi:"Welcome to the Tower of London, brave explorers! Castles, crown jewels and some very special birds are waiting for you.",
+  hi:"Welcome to the Tower of London, brave explorers! Castles, the Crown Jewels and some very special birds are waiting for you. Keep your eyes open!",
   hiEs:"¡Bienvenidos a la Torre de Londres! Castillos, joyas de la corona y unas aves muy especiales los esperan.",
   facts:[
    ["Los cuervos guardianes","Una leyenda dice que si los cuervos se van de la Torre, el reino caerá. Por eso siempre cuidan al menos seis.","Count the ravens!"],
@@ -328,9 +328,9 @@ const TOURS={
    ["No es London Bridge","Mucha gente confunde Tower Bridge con London Bridge, que es otro puente mucho más sencillo.","This is Tower Bridge, not London Bridge."],
    ["Un puente que se abre","Tower Bridge se levanta para dejar pasar barcos altos. Abrió en 1894.","The bridge opens for tall ships."]],
   say:["Excuse me, where are the Crown Jewels?","Disculpe, ¿dónde están las joyas de la corona?"],
-  quiz:{q:"¿Qué dice la leyenda de los cuervos?",o:["Si se van, el reino cae","Traen buena suerte en exámenes","Cuidan los puentes"],a:0,why:"Por eso siempre hay al menos seis cuervos en la Torre."}},
+  quiz:{q:"¿Qué aves cuidan siempre en la Torre de Londres?",o:["Palomas","Cuervos","Gaviotas"],a:1,why:"La leyenda dice que si los cuervos se van, el reino caerá. Por eso siempre hay al menos seis."}},
  palace:{name:"Buckingham Palace",short:"Buckingham",icon:"guard",bg:"guard",lat:51.5014,lng:-0.1419,r:400,reward:["palace","guard"],
-  hi:"Good day and welcome to Buckingham Palace! Stand tall like a guard and keep your eyes open, you might see the Changing of the Guard.",
+  hi:"Good day, and welcome to Buckingham Palace! Stand tall like a guard and keep your eyes open. You might see the Changing of the Guard!",
   hiEs:"¡Bienvenidos a Buckingham Palace! Párense derechos como un guardia y pongan atención: tal vez vean el cambio de guardia.",
   facts:[
    ["775 habitaciones","El palacio tiene 775 habitaciones, incluidas 78 baños.","It has 775 rooms!"],
@@ -338,28 +338,28 @@ const TOURS={
    ["Gorros altísimos","Los gorros de los guardias se llaman bearskins y miden unos 45 centímetros.","Those tall hats are called bearskins."],
    ["Cambio de guardia","Es una ceremonia con música y desfile. Llega temprano para alcanzar buen lugar.","Don't miss the Changing of the Guard."]],
   say:["Brave like a guard!","¡Valiente como un guardia!"],
-  quiz:{q:"¿Cómo se llama el gorro de los guardias?",o:["Bearskin","Beanie","Top hat"],a:0,why:"Se llama bearskin y mide unos 45 cm."}},
+  quiz:{q:"¿Cómo se llama el gorro alto y negro de los guardias?",o:["Bearskin","Beanie","Top hat"],a:0,why:"Se llama bearskin y mide unos 45 cm."}},
  museum:{name:"British Museum",short:"British Museum",icon:"flag",bg:"day",lat:51.5194,lng:-0.1270,r:300,reward:[],
-  hi:"Welcome to the British Museum! Millions of objects from all over the world live here. Let's go find some treasures.",
-  hiEs:"¡Bienvenidos al British Museum! Aquí viven millones de objetos de todo el mundo. Vamos a buscar tesoros.",
+  hi:"Welcome to the British Museum! Treasures from all over the world live here. Let's go and find some of them together.",
+  hiEs:"¡Bienvenidos al British Museum! Aquí viven tesoros de todo el mundo. Vamos a buscar algunos juntos.",
   facts:[
    ["La piedra Rosetta","Gracias a esta piedra se logró leer los jeroglíficos egipcios. Búscala en la sala de Egipto.","Find the Rosetta Stone."],
    ["Entrada gratis","El museo es gratuito desde que abrió en 1759.","Entry is free."],
    ["Momias de verdad","Tiene una de las colecciones de momias egipcias más grandes fuera de Egipto.","Say hello to the mummies."],
    ["Millones de objetos","Guarda cerca de ocho millones de objetos, pero solo se exhibe una parte.","Only a small part is on display."]],
-  say:["Where is the Rosetta Stone?","¿Dónde está la piedra Rosetta?"],
-  quiz:{q:"¿Para qué sirvió la piedra Rosetta?",o:["Para leer jeroglíficos","Para construir pirámides","Para hacer monedas"],a:0,why:"Tenía el mismo texto en tres escrituras."}}
+  say:["Excuse me, where is the Rosetta Stone?","Disculpe, ¿dónde está la piedra Rosetta?"],
+  quiz:{q:"¿Qué se pudo leer gracias a la piedra Rosetta?",o:["Los jeroglíficos egipcios","Los mapas antiguos de Londres","La escritura maya"],a:0,why:"Tenía el mismo texto en tres escrituras, y eso permitió descifrar los jeroglíficos."}}
 };
 const RETOS=[
- {id:"bus",t:"Súbete a un double decker",d:"Siéntate en el piso de arriba."},
- {id:"taxi",t:"Encuentra un black cab",d:"Los taxistas estudian miles de calles para su examen The Knowledge."},
- {id:"phone",t:"Foto en una cabina roja",d:"Tómate una foto dentro de una cabina telefónica."},
- {id:"post",t:"Encuentra un buzón rojo",d:"Algunos tienen las iniciales del rey o la reina de su época."},
- {id:"tea",t:"Prueba un té inglés",d:"Pídelo en inglés: “A cup of tea, please.”"},
- {id:"flag",t:"Habla con alguien en inglés",d:"Pregunta una dirección o haz un pedido tú solo."},
- {id:"snow",t:"Haz un amigo nuevo",d:"Pregúntale su nombre y de dónde es."}];
+ {id:"bus",t:"Foto en un double decker",d:"Súbete al piso de arriba de un autobús rojo y tómate una selfie."},
+ {id:"taxi",t:"Foto con un black cab",d:"Encuentra un taxi negro de Londres y tómale una foto."},
+ {id:"phone",t:"Foto en una cabina roja",d:"Tómate una foto dentro o junto a una cabina telefónica roja."},
+ {id:"post",t:"Foto con un buzón rojo",d:"Busca un buzón rojo en la calle y tómate una foto con él."},
+ {id:"tea",t:"Foto de tu té inglés",d:"Pídelo en inglés, \u201cA cup of tea, please\u201d, y tómale una foto."},
+ {id:"flag",t:"Foto con la Union Flag",d:"Encuentra una bandera del Reino Unido y tómate una foto con ella."},
+ {id:"snow",t:"Selfie de invierno",d:"Tómate una selfie bien abrigado, con gorro y bufanda."}];
 const ALL=["bigben","eye","bridge","bus","phone","taxi","guard","palace","flag","tea","post","snow"];
-const NAMES={bigben:"Big Ben",eye:"London Eye",bridge:"Tower Bridge",bus:"Bus",phone:"Cabina",taxi:"Black cab",guard:"Guardia",palace:"Palacio",flag:"Union Flag",tea:"Té",post:"Buzón",snow:"Amigo"};
+const NAMES={bigben:"Big Ben",eye:"London Eye",bridge:"Tower Bridge",bus:"Bus",phone:"Cabina",taxi:"Black cab",guard:"Guardia",palace:"Palacio",flag:"Union Flag",tea:"Té",post:"Buzón",snow:"Invierno"};
 
 /* ====== estado (se guarda en el teléfono si se puede) ====== */
 let S={got:[],seen:{},geo:false};
@@ -439,7 +439,7 @@ function openGuide(k){
  <div class="gs"><h3>Fun facts</h3></div>
  <div class="facts" id="facts">${t.facts.map((f,i)=>`<div class="fact"><div class="n">Fun fact ${i+1} de ${t.facts.length}</div><h4>${f[0]}</h4><p>${f[1]}</p><div class="en">In English: ${f[2]}</div></div>`).join("")}</div>
  <div class="dots" id="fdots">${t.facts.map((_,i)=>`<i class="${i?"":"on"}"></i>`).join("")}</div>
- <div class="gs"><h3>Dilo en inglés</h3><div class="say"><div class="t"><b>${t.say[0]}</b><span>${t.say[1]}</span></div><button class="mini" onclick="say('${t.say[0].replace(/'/g,"\\'")}')" aria-label="Escuchar frase"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 5V4L8 9zM16 8a5 5 0 0 1 0 8"/></svg></button></div></div>
+ <div class="gs"><h3>Dilo en inglés</h3><div class="say"><div class="t"><b>${t.say[0]}</b><span>${t.say[1]}</span></div><button class="mini" onclick="playRec(AUD.say[cur],TOURS[cur].say[0])" aria-label="Escuchar frase"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 5V4L8 9zM16 8a5 5 0 0 1 0 8"/></svg></button></div></div>
  <div class="gs"><h3>Reto rápido</h3><div class="q"><p>${t.quiz.q}</p>${t.quiz.o.map((o,i)=>`<button class="opt" onclick="answer(this,${i})">${o}</button>`).join("")}<div class="why" id="why">${t.quiz.why}</div></div></div>
  <div class="gs"><h3>Tu dato curioso</h3><div class="q"><p style="font-size:15px">¿Qué fue lo que más te sorprendió aquí?</p><textarea class="mine" placeholder="Escríbelo con tus palabras" oninput="saveNote('${k}',this.value)">${esc((S.notes||{})[k]||"")}</textarea></div></div>
  <div class="claim">${t.reward.length?`<button class="btn gold full" id="claimBtn" onclick="claim()">${t.reward.every(r=>S.got.includes(r))?"Brick ganado ✓":"Gana tu brick"}</button>`:`<button class="btn gold full" onclick="closeGuide()">Terminar visita</button>`}</div>`;
@@ -454,14 +454,18 @@ function claim(){const t=TOURS[cur];const nw=t.reward.filter(r=>!S.got.includes(
 /* ====== audio (voz del teléfono, sin internet) ====== */
 let speaking=false;
 function voice(){const vs=speechSynthesis.getVoices();return vs.find(v=>/en-GB/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang))}
+const AUD={hi:{westminster:"audio/hi-westminster.mp3",eye:"audio/hi-eye.mp3",tower:"audio/hi-tower.mp3",palace:"audio/hi-palace.mp3",museum:"audio/hi-museum.mp3"},say:{westminster:"audio/say-westminster.mp3",eye:"audio/say-eye.mp3",tower:"audio/say-tower.mp3",palace:"audio/say-palace.mp3",museum:"audio/say-museum.mp3"}};
+let player=null;
+function playRec(src,txt,onend){stopRec();try{speechSynthesis.cancel()}catch(e){};player=new Audio(src);player.onended=()=>{onend&&onend()};player.play().catch(()=>{player=null;say(txt,onend)})}
+function stopRec(){if(player){player.pause();player=null}}
 function say(txt,onend){if(!("speechSynthesis" in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);const v=voice();if(v)u.voice=v;u.lang=v?v.lang:"en-GB";u.rate=.95;u.onend=onend||null;speechSynthesis.speak(u)}
 function speak(){const t=TOURS[cur];const a=$("#aud");
  if(speaking){stopSpeak();return}
  $("#subt").innerHTML=`<b style="color:#fff">${t.hi}</b><br><span style="color:#9FB2D8">${t.hiEs}</span>`;
  if(!("speechSynthesis" in window)){return}
  speaking=true;a.classList.add("playing");$("#pi").innerHTML='<path d="M7 5h4v14H7zM13 5h4v14h-4z"/>';
- say(t.hi,()=>{stopSpeak()})}
-function stopSpeak(){speaking=false;try{speechSynthesis.cancel()}catch(e){}const a=$("#aud");if(a){a.classList.remove("playing");$("#pi").innerHTML='<path d="M8 5v14l11-7z"/>'}}
+ playRec(AUD.hi[cur],t.hi,()=>{stopSpeak()})}
+function stopSpeak(){speaking=false;stopRec();try{speechSynthesis.cancel()}catch(e){}const a=$("#aud");if(a){a.classList.remove("playing");$("#pi").innerHTML='<path d="M8 5v14l11-7z"/>'}}
 
 /* ====== ubicación ====== */
 let wid=null;
